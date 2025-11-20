@@ -1,0 +1,30 @@
+<html>
+   <head>
+    <title>Genesis not ready report</title>
+        <!-- Bootstrap CSS -->
+    
+        <!-- In your base template (e.g., base.html) inside <head> tag -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+   </head>
+   <body>
+    <br>
+    <br>
+    <center>
+<!-- new_entry_page.html -->
+<form method="POST">
+    {% csrf_token %}
+    
+    <div class="form-group">
+        <label for="{{ form.name_agent.id_for_label }}">Name Agent</label>
+        {{ form.name_agent }}  <!-- Automatically rendered form field -->
+        <label for="{{ form.last_name.id_for_label }}">Last Name </label>
+        {{ form.last_name }} 
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+   </body>
+</html>
